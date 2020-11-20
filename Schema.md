@@ -27,6 +27,7 @@
 |  `body`  | string       | not null   |
 |  `title`  | string       | not null  |
 |  `notebook_id`  | integer | not null  |
+|  `user_id`  | integer | not null, foreign key  |
 |  `created_at`  | datetime       | not null   |
 |  `updated_at`  | datetime       | not null   |
 
