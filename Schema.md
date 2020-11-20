@@ -24,7 +24,7 @@
 | Column Name | Data Type | Details |
 | :---         |     :---      |          :--- |
 |  `id`  | integer | not null, primary key    |
-|  `content`  | string       | not null   |
+|  `body`  | string       | not null   |
 |  `title`  | string       | not null  |
 |  `notebook_id`  | integer | not null  |
 |  `created_at`  | datetime       | not null   |
